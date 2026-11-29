@@ -77,3 +77,6 @@ Use the classes from `shared/theme.css` (`ai-card`, `ai-btn`, `ai-btn--primary`,
 **Lesson 4: Robot Vacuums.** The steps are Meet Robo, Time Machine, Cleaning Race, Laser Eyes, Camera Eyes, Inventor, Big Ideas, Quiz, and a certificate.
 
 **Lesson 5: Autonomous Driving.** A road trip with Lumi, ported from a colleague's single-file lesson and restyled. It has five zones (Past Town, Tech City, Risk Ridge, Green Garage, Finish), and each zone runs Learn → Play → Think → Checkpoint. The checkpoints are toll-gate lane quizzes with a confidence check, worth up to 12 stars. The lesson ends with a rule book and the "Road Ready" certificate.
+
+
+"i am also here" - cass
